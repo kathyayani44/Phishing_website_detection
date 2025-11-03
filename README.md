@@ -98,18 +98,6 @@ jupyter notebook Phishing_website_Detection.ipynb
 
 ## 📦 Future Improvements
 - Expand dataset with live phishing URLs
-- Integrate real-time detection via API (Flask/FastAPI)
-- Add explainability using SHAP or LIME
+- Integrate real-time detection via API 
 - Deploy model as a web-based detection service
 
----
-
-## 🧑‍💻 Author
-**Akshatha Kathyayani**  
-🎓 B.Tech in Computer Science (AIML) @ VNR VJIET, Hyderabad  
-💡 Passionate about AI, Machine Learning, and Cybersecurity
-
----
-
-## 📜 License
-This project is licensed under the **MIT License** – feel free to use and modify it.
